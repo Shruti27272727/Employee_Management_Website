@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="app1.client/app1.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="App1.Server/App1.Server.csproj" />
+</Solution>
